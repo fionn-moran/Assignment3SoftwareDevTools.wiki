@@ -12,7 +12,7 @@ Assuming there are shops stored, this menu option will open a sub-menu where you
 <img width="887" alt="Screenshot 2023-04-30 at 09 35 52" src="https://user-images.githubusercontent.com/60884050/235343747-5513db9a-fe65-47ee-ab59-4f91754580b2.png">
 
 
-## 3) Update a Note
+## 3) Update a Coffee Shop
 
 This option will allow you to update a previously added coffee shop, changing any value you wish. It will again open the list sub-menu. Following this you will enter the index of the coffee shop you wish to update. Example below:
 
