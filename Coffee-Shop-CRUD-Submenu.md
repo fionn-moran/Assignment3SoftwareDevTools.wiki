@@ -24,4 +24,7 @@ This option will allow you to update a previously added coffee shop, changing an
 This option will allow you to delete a specific coffee shop by entering the index of that coffee shop. Example below:
 <img width="404" alt="Screenshot 2023-04-30 at 09 37 38" src="https://user-images.githubusercontent.com/60884050/235343826-b83bc7c1-75f9-4af1-903e-db616a7adae8.png">
 
+## 5) Close a shop
+
+This option will allow you to close a specific coffee shop by entering the index of that coffee shop.
 
