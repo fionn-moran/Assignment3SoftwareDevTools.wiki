@@ -3,7 +3,7 @@
 <img width="445" alt="Screenshot 2023-04-30 at 09 47 49" src="https://user-images.githubusercontent.com/60884050/235344235-2c85422e-3982-482e-9c1b-46fd21ba701b.png">
 
 
-## 5) Search for sales
+## 1) Search for sales
 
 The first menu option will allow you search for a sale by name
 
